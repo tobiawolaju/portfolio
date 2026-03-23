@@ -216,6 +216,46 @@ export default function Home() {
       <footer className="py-8 px-8 text-center text-gray-500 text-sm">
         <p>© 2026 Tobiloba Awolaju. Built with Next.js</p>
       </footer>
+
+      {/* Beyond Code */}
+      <section className="py-20 px-8 bg-[#0f0f0f]">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-3xl font-bold mb-8">Beyond Code</h2>
+          <p className="text-gray-400 mb-8">
+            Web3 & AI is my focus, but here's what else keeps me busy:
+          </p>
+          
+          <div className="space-y-6">
+            <div className="bg-[#1a1a1a] rounded-xl p-6">
+              <h3 className="text-xl font-bold mb-2">🎨 Digital Art</h3>
+              <p className="text-gray-400 text-sm">
+                Creating artwork in my free time — all the art in World of Nads is mine.
+              </p>
+            </div>
+            
+            <div className="bg-[#1a1a1a] rounded-xl p-6">
+              <h3 className="text-xl font-bold mb-2">🧪 Experimental Projects</h3>
+              <p className="text-gray-400 text-sm">
+                Always exploring ideas. Building things just to see if they work.
+              </p>
+            </div>
+            
+            <div className="bg-[#1a1a1a] rounded-xl p-6">
+              <h3 className="text-xl font-bold mb-2">📚 Research & Learning</h3>
+              <p className="text-gray-400 text-sm">
+                Reading papers on robotics, ML, and weird tech — recently dove deep into "seeing through walls via wifi" research. Fascinated by what's possible.
+              </p>
+            </div>
+
+            <div className="bg-[#1a1a1a] rounded-xl p-6">
+              <h3 className="text-xl font-bold mb-2">🤖 Robotics & ML</h3>
+              <p className="text-gray-400 text-sm">
+                EEE background means I enjoy digging into robotics and machine learning papers. The intersection of hardware and software excites me.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
