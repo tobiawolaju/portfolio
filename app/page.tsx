@@ -1,4 +1,10 @@
-import Link from "next/link";
+import type { Metadata } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Tobiloba Awolaju | Web3 Developer (Game + AI)",
+  description: "Web3 developer specializing in games & AI agents. Built World of Nads (Monad), Noogler (embodied AI). TypeScript, Solidity, Godot, Rust.",
+};
 
 export default function Home() {
   return (
@@ -28,11 +34,22 @@ export default function Home() {
             <a 
               href="https://github.com/tobiawolaju"
               target="_blank"
-              className="px-6 py-3 border border-white rounded-lg hover:bg-white/10 transition"
+              className="px-6 py-3 border border-gray-600 rounded-lg hover:bg-white/10 transition"
             >
               GitHub
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* Social Links */}
+      <section className="py-8 px-8">
+        <div className="flex gap-4 justify-center">
+          <a href="https://www.instagram.com/tobiawolaju_?igsh=MWx0ZmE2NTYzeWc0dA==" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">📸</a>
+          <a href="https://x.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">𝕏</a>
+          <a href="https://warpcast.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">🗣️</a>
+          <a href="https://www.linkedin.com/in/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">💼</a>
+          <a href="https://github.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">🐙</a>
         </div>
       </section>
 
@@ -46,7 +63,7 @@ export default function Home() {
             and AI agent systems.
           </p>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2" style={{ gap: '1rem' }}>
             {["TypeScript", "Solidity", "Godot", "React", "Node.js", "Rust", "EVM/Monad", "AI Agents"].map((skill) => (
               <div key={skill} className="px-4 py-2 bg-[#1a1a1a] rounded-lg text-center">
                 {skill}
@@ -62,7 +79,7 @@ export default function Home() {
           <h2 className="text-3xl font-bold mb-8">Featured Project</h2>
           
           <div className="bg-[#1a1a1a] rounded-2xl p-8 border border-purple-500/30">
-            <div className="flex items-start justify-between mb-4">
+            <div className="flex items-start justify-between mb-4" style={{ display: 'flex', justifyContent: 'space-between' }}>
               <div>
                 <h3 className="text-2xl font-bold text-purple-400">World of Nads</h3>
                 <p className="text-gray-400">worldofnads.xyz</p>
@@ -79,7 +96,7 @@ export default function Home() {
               Did all the art, modeling, and smart contracts myself.
             </p>
             
-            <div className="grid md:grid-cols-2 gap-6 mb-6">
+            <div className="grid grid-cols-2 gap-6 mb-6" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
               <div className="space-y-2">
                 <h4 className="font-semibold text-white">What I Built</h4>
                 <ul className="text-gray-400 text-sm space-y-1">
@@ -126,14 +143,14 @@ export default function Home() {
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl font-bold mb-8">Other Projects</h2>
           
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-2 gap-6" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
             <div className="bg-[#1a1a1a] rounded-xl p-6">
               <h3 className="text-xl font-bold mb-2">Noogler</h3>
               <p className="text-gray-400 text-sm mb-4">
                 Embodied AI agent that operates computers like a human. Sees screen, 
                 controls mouse/keyboard, completes tasks autonomously.
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
+              <div className="flex flex-wrap gap-2 mb-4" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                 {["Svelte", "Node.js", "Rust", "Gemini API"].map(s => (
                   <span key={s} className="text-xs px-2 py-1 bg-[#2a2a2a] rounded">{s}</span>
                 ))}
@@ -149,7 +166,7 @@ export default function Home() {
                 Production blockchain indexing engine with reorg detection, 
                 rate-limit resilience, and real-time execution trace streaming.
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
+              <div className="flex flex-wrap gap-2 mb-4" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                 {["JavaScript", "Blockchain", "PostgreSQL"].map(s => (
                   <span key={s} className="text-xs px-2 py-1 bg-[#2a2a2a] rounded">{s}</span>
                 ))}
@@ -165,7 +182,7 @@ export default function Home() {
                 AI-assisted crypto trading infrastructure with distributed 
                 signal aggregation and optional automated execution.
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
+              <div className="flex flex-wrap gap-2 mb-4" style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                 {["TypeScript", "Trading", "AI"].map(s => (
                   <span key={s} className="text-xs px-2 py-1 bg-[#2a2a2a] rounded">{s}</span>
                 ))}
@@ -175,17 +192,6 @@ export default function Home() {
               </a>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Social Links */}
-      <section className="py-8 px-8">
-        <div className="flex gap-4 justify-center">
-          <a href="https://www.instagram.com/tobiawolaju_?igsh=MWx0ZmE2NTYzeWc0dA==" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">📸</a>
-          <a href="https://x.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">𝕏</a>
-          <a href="https://warpcast.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">🗣️</a>
-          <a href="https://www.linkedin.com/in/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">💼</a>
-          <a href="https://github.com/tobiawolaju" target="_blank" className="text-gray-400 hover:text-white transition text-2xl">🐙</a>
         </div>
       </section>
 
